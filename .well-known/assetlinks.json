@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.dofear.twa",
+        "sha256_cert_fingerprints": ["41:26:FD:84:37:34:81:E0:DE:30:E2:42:79:65:E7:07:FD:5B:C4:D6:E7:AA:F6:4A:D8:D4:C5:06:A0:02:B1:73"]
+      }
+    }]
